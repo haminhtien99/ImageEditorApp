@@ -1,0 +1,11 @@
+<RCC>
+  <qresource prefix="/">
+    <file>icons/app.png</file>
+    <file>icons/open.png</file>
+    <file>icons/save.png</file>
+    <file>icons/crop.png</file>
+    <file>icons/transparent.png</file>
+    <file>icons/undo.png</file>
+    <file>icons/redo.png</file>
+  </qresource>
+</RCC>
